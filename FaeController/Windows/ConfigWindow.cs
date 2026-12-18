@@ -165,6 +165,8 @@ public class ConfigWindow : Window, IDisposable
         ImGui.Separator();
         ImGui.Spacing();
 
+        ImGui.BeginDisabled();
+
         var disableAutoAttack = configuration.EnableDisableAutoAttackOnPull;
         if (ImGui.Checkbox("Disable auto-attacks on encounter start", ref disableAutoAttack))
         {
@@ -172,9 +174,11 @@ public class ConfigWindow : Window, IDisposable
             configuration.Save();
         }
 
+        ImGui.EndDisabled();
+
         ShowTooltipIfHovered(
             "Blocks the game from re-enabling auto-attack while out of combat, so the first hit " +
-            "on pull comes from your opener instead of an instant auto-attack swing.");
+            "on pull comes from your opener instead of an instant auto-attack swing. Currently doesn't work.");
 
         ImGui.Spacing();
         ImGui.Separator();
