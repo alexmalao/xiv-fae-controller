@@ -15,10 +15,10 @@
   "InternalName": "FaeController",
   "RepoUrl": "https://github.com/alexmalao/xiv-fae-controller",
   "IconUrl": "https://raw.githubusercontent.com/alexmalao/xiv-fae-controller/master/Data/fae.png",
-  "LastUpdate": 1793328748,
+  "LastUpdate": 1797620565,
   "DownloadLinkInstall": "https://github.com/alexmalao/xiv-fae-controller/releases/latest/download/latest.zip",
   "DownloadLinkUpdate": "https://github.com/alexmalao/xiv-fae-controller/releases/latest/download/latest.zip",
-  "AssemblyVersion": "0.1.0.0",
+  "AssemblyVersion": "0.1.1.0",
   "ApplicableVersion": "any",
   "DalamudApiLevel": "15"
 }
